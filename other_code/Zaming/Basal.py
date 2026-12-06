@@ -259,7 +259,7 @@ class Basal:
             elif bool(self.polar == 1):
                 outout += "দ"
 
-        if bool(self.discretion == 0):
+        if bool(self.discretion == 1):
             outout += "গ"
         
         if bool(self.echo != 2):
