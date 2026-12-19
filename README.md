@@ -5,8 +5,8 @@ The file definitions.md contains simplified definitions for the framework, with 
 
 The code files are for proving (computationally) that the system works, and is useful.
 
-The Python files is meant for sets of data to be put on a graph.
-The C# files is meant for cryptography.
+The Python files are meant for sets of data to be put on a graph or analysed.
+The C# files are meant for cryptography.
 The C++ files are for specialised functions, and do not contain all basal functions, made for where other languages are not as good: ROCm, microcontrollers; it is based on the python version.
 
     The directories 'list_syntax' and 'word_syntax' are libraries that use different syntaxes for their calculations, as well as input and output.
