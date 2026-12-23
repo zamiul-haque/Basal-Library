@@ -3,7 +3,7 @@ The library of files for my experiment of a branch of mathematics (basal).
 
 The file definitions.md contains simplified definitions for the framework, with hyperlinks to files in the documentation.
 
-The code files are for proving (computationally) that the system works, and is useful.
+The code files are for proving (computationally) that the system works, and is useful for experimenting with Basal.
 
 The Python files are meant for sets of data to be put on a graph or analysed.
 The C# files are meant for cryptography.
@@ -11,6 +11,5 @@ The C++ files are for specialised functions, and do not contain all basal functi
 
     The directories 'list_syntax' and 'word_syntax' are libraries that use different syntaxes for their calculations, as well as input and output.
 
-I will fix the code files (some may not work as intended) after clearing up the documentation.
 
 There is a directory 'other_code' for code related to Basal, but is not the core module.
